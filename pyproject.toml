@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "setae"
+version = "0.1.0"
+description = "Bio-inspired surface mechanics in JAX: differentiable contact, adhesion, and drag from gecko feet to shark skin"
+readme = {text = "Bio-inspired surface mechanics in JAX", content-type = "text/plain"}
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [
+    {name = "Morgan Hough"},
+]
+keywords = ["biomimetics", "contact-mechanics", "adhesion", "jax", "differentiable-simulation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "jax>=0.4.20",
+    "jaxlib>=0.4.20",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+ode = ["diffrax>=0.6.0"]
+nn = ["equinox>=0.11.0"]
+opt = ["optax>=0.1.7"]
+evo = ["evosax>=0.1.0"]
+test = ["pytest>=7.0", "pytest-xdist"]
+dev = ["setae[ode,nn,opt,test]", "ruff", "mypy"]
+
+[project.urls]
+Homepage = "https://github.com/m9h/setae"
+Repository = "https://github.com/m9h/setae"
+
+[tool.hatch.build.targets.wheel]
+packages = ["setae"]
+
+[tool.pytest.ini_options]
+testpaths = ["setae/tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
