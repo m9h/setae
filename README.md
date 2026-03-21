@@ -1,3 +1,13 @@
+---
+category: research
+section: introduction
+weight: 10
+title: "Setae: Bio-Inspired Surface Mechanics in JAX"
+status: draft
+slide_summary: "Differentiable simulation of biological surface contacts — gecko adhesion, shark drag, lotus self-cleaning — filling the gap left by existing physics engines that lack JKR/DMT adhesive contact mechanics."
+tags: [jax, bio-inspired, contact-mechanics, adhesion, gecko, differentiable-physics, surface-mechanics, hierarchical-structures]
+---
+
 # setae
 
 Bio-inspired surface mechanics in JAX. Differentiable simulation of

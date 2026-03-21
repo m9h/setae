@@ -29,3 +29,8 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+manuscript/output/
+
+autoresearch/results.tsv
+autoresearch/run.log

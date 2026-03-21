@@ -1,3 +1,13 @@
+---
+category: infrastructure
+section: appendix
+weight: 50
+title: "Setae Architecture and Developer Guide"
+status: draft
+slide_summary: "Five-layer architecture from contact primitives to optimization, with SI units, NamedTuple pytrees, float64 precision, and experimental validation against published data."
+tags: [jax, architecture, developer-guide, testing, setae]
+---
+
 # setae -- Bio-Inspired Surface Mechanics in JAX
 
 ## Quick start

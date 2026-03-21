@@ -1,0 +1,32 @@
+project:
+  name: setae
+  title: 'Bio-inspired surface mechanics in JAX: differentiable contact, adhesion,
+    and drag from gecko feet to shark skin'
+  short_title: setae
+authors:
+- name: Morgan Hough
+  affiliation: ''
+  email: ''
+  orcid: ''
+date: '2026-03-20'
+version: 0.1.0
+abstract_source: auto
+keywords:
+- biomimetics
+- contact-mechanics
+- adhesion
+- jax
+- differentiable-simulation
+exclude_drafts: false
+bibliography: references.bib
+beamer_theme: metropolis
+scan_paths:
+- .
+exclude_paths:
+- .git
+- .venv
+- node_modules
+- __pycache__
+- manuscript/output
+- .github
+output_dir: manuscript/output
